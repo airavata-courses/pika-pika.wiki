@@ -38,7 +38,7 @@ kafka-topics --zookeeper 127.0.0.1:2181 --create --topic front-end-data-retrieva
 
 ```
 
-# Data Retrieval Service
+## Data Retrieval Service
 
 This microservice takes into account location, date of the query being made and gets NEXRAD radar and version data of the file we need to predict weather of the given location.
 
@@ -59,7 +59,7 @@ mvn clean install && mvn spring-boot:run
 
 Ensure that the port 8080 is not busy.
 
-# For API Gateway Microservice, Frontend-data-retrieval-microservice, Post-processing-microservice, Session-management-microservice, User-management-microservice
+## For API Gateway Microservice, Frontend-data-retrieval-microservice, Post-processing-microservice, Session-management-microservice, User-management-microservice
 
 ## Installation
 
@@ -76,9 +76,10 @@ Install the api gateway microservice by running the following command in the fol
 ```python
 cd <microservice-folder-name> (i.e. user-management-microservice)
 npm install
+node .
 ```
 
-# Model-Execution-Microservice
+## Model-Execution-Microservice
 
 ## Installation
 
@@ -101,7 +102,7 @@ Execute the python script using the following command :
 python consumer.py
 ```
 
-# Frontend
+## Frontend
 
 ## Installation
 
