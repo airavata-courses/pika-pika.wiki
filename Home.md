@@ -59,7 +59,9 @@ mvn clean install && mvn spring-boot:run
 
 Ensure that the port 8080 is not busy.
 
-## For API Gateway Microservice, Frontend-data-retrieval-microservice, Post-processing-microservice, Session-management-microservice, User-management-microservice
+## For the following Microservices
+
+API Gateway Microservice, Frontend-data-retrieval-microservice, Post-processing-microservice, Session-management-microservice, User-management-microservice
 
 ## Installation
 
