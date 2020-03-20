@@ -17,7 +17,7 @@ Then, after that run the following command:
 docker run --name pika-ubuntu -v <folder-path-for-volume>:/data -it akshayrajvanshi1992/pika-pika-ubuntu "/bin/bash"
 ```
 
-<folder-path-for-volume> is the folder which your container accesses. It would be better if you make a folder on your Desktop for easy access.
+The "folder-path-for-volume" is the folder which your container accesses. It would be better if you make a folder on your Desktop for easy access.
 
 When you have to login later, run this command to enter inside your container you just created:
 
