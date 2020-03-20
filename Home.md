@@ -1,6 +1,25 @@
 Welcome to the pika-pika wiki!
 
-Please find the architecture diagram at : https://drive.google.com/file/d/1qHBmQgGoLnbUws8xLXEn1bedcwGb8UPz/view?usp=sharing
+Please find the architecture diagram at https://drive.google.com/file/d/1qHBmQgGoLnbUws8xLXEn1bedcwGb8UPz/view?usp=sharing
+
+Firstly run the following command,
+
+```
+docker pull akshayrajvanshi1992/pika-pika-ubuntu:latest
+```
+
+Then, after that run the following command:
+
+```
+docker run --name pika-ubuntu -v <folder-path-for-volume>:/data -it akshayrajvanshi1992/pika-pika-ubuntu "/bin/bash"
+```
+
+
+
+
+
+
+
 
 # Dockerized Kafka
 
