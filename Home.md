@@ -2,7 +2,7 @@ Welcome to the pika-pika wiki!
 
 Please find the architecture diagram at https://drive.google.com/file/d/1qHBmQgGoLnbUws8xLXEn1bedcwGb8UPz/view?usp=sharing
 
-Login into https://iu.jetstream-cloud.org/auth/login/ and 
+Login into https://iu.jetstream-cloud.org/auth/login/ and ensure your allocation is TG-CCR*****43. Make sure it ends with the number 43 and download OpenRC File v3 from the top right corner dropdown.
 
 Ensure the Docker is running on your system. 
 Firstly run the following command,
@@ -19,6 +19,16 @@ docker run --name pika-ubuntu -v <folder-path-for-volume>:/data -it akshayrajvan
 
 <folder-path-for-volume> is the folder which your container accesses. It would be better if you make a folder on your Desktop for easy access.
 
+When you have to login later, run this command to enter inside your container you just created:
+
+```
+docker container start pika-ubuntu
+docker exec -it pika-ubuntu /bin/bash
+```
+
+Copy your OpenRC v3 file into the volume folder you created for pika-ubuntu container. Then run the following command. Then login again into the docker container with the exec command given above.
+
+cp -p /data/<OpenRC file> ~/openstack/
 
 
 
