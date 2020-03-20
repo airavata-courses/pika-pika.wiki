@@ -2,17 +2,22 @@ Welcome to the pika-pika wiki!
 
 Please find the architecture diagram at https://drive.google.com/file/d/1qHBmQgGoLnbUws8xLXEn1bedcwGb8UPz/view?usp=sharing
 
+Login into https://iu.jetstream-cloud.org/auth/login/ and 
+
+Ensure the Docker is running on your system. 
 Firstly run the following command,
 
 ```
 docker pull akshayrajvanshi1992/pika-pika-ubuntu:latest
 ```
 
-Then, after that run the following command:
+Then, after that run the following command: 
 
 ```
 docker run --name pika-ubuntu -v <folder-path-for-volume>:/data -it akshayrajvanshi1992/pika-pika-ubuntu "/bin/bash"
 ```
+
+<folder-path-for-volume> is the folder which your container accesses. It would be better if you make a folder on your Desktop for easy access.
 
 
 
