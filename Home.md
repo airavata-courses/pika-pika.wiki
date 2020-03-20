@@ -28,8 +28,9 @@ docker exec -it pika-ubuntu /bin/bash
 
 Copy your OpenRC v3 file into the volume folder you created for pika-ubuntu container. Then run the following command. Then login again into the docker container with the exec command given above.
 
+```
 cp -p /data/<OpenRC file> ~/openstack/
-
+```
 
 
 
