@@ -92,16 +92,19 @@ cd ~/ansible
 
 Now you have to replace the master_ip and worker_ip with the IPs of the master and worker VMs you created above.
 Also, you have to give absolute paths of the ssh keys you created.
-For example, 
-
-```
-master ansible_host=149.165.170.200 ansible_user=ubuntu ansible_ssh_private_key_file=~/openstack/pika-pika-api-key
-```
 
 You can do these by this command.
 ```
 nano hosts
 ```
+
+Now replace the lines for master and worker IPs in the hosts like this:
+
+```
+master ansible_host=149.165.170.200 ansible_user=ubuntu ansible_ssh_private_key_file=~/openstack/pika-pika-api-key
+```
+
+
 
 Then, change the initials.yml file. There, change the with_file tag with your ssh public key path.
 ```
