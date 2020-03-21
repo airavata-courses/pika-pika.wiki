@@ -75,7 +75,13 @@ Then we will assign IPs to all 3 VMs. Do this for every VM you created above
 
 ```
 openstack floating ip create public
-openstack server add floating ip <VM name> <your.ip.number.here>
+openstack server add floating ip <VM-master> <your.ip.number.here>
+
+openstack floating ip create public
+openstack server add floating ip <VM-worker1> <your.ip.number.here>
+
+openstack floating ip create public
+openstack server add floating ip <VM-worker2> <your.ip.number.here>
 ```
 
 Now we have the VMs ready fully. Lets set up the Kubernetes system. For that, you'll run some Ansible playbooks.
