@@ -133,7 +133,7 @@ ansible-playbook -i hosts ~/ansible/workers.yml
 To login into your Kubernetes master, you can do:
 
 ```
-ssh -i ~/openstack/<ssh-api-key> ubuntu@<VM-master-IP>
+ssh -i ~/openstack/pika-pika-api-key ubuntu@<VM-master-IP>
 ```
 
 To verify your Kubernetes installation, run the following command:
