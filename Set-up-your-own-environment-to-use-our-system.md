@@ -115,13 +115,13 @@ with_file
   - ~/openstack/pika-pika-api-key.pub    <---- absolute path of the ssh file you created (the public key)
 ```
 
-Next, you can test Ansible playbooks with the help of the ping command. Say yes to adding the fingerprint 3 times. (once for each of the VMs)
+Next, you can test Ansible playbooks with the help of the ping command. 
 
 ```
 ansible all -m ping
 ```
 
-Once you see success, you are good to run all the ansible commands. 
+Once you see success, you are good to run all the ansible commands. Say yes to adding the fingerprint 3 times. (once for each of the VMs)
 
 ```
 ansible-playbook -i hosts ~/ansible/initials.yml
