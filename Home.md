@@ -26,11 +26,51 @@ docker container start pika-ubuntu
 docker exec -it pika-ubuntu /bin/bash
 ```
 
-Copy your OpenRC v3 file into the volume folder you created for pika-ubuntu container. Then log in again into the docker container with the exec command given above and run the following command. 
+Copy your OpenRC v3 file into the volume folder you created for pika-ubuntu container. Then log in again into the docker container with the exec command given above and run the following commands. 
 
 ```
 cp -p /data/<OpenRC file> ~/openstack/
+cd ~/openstack
+source <OpenRC file>
 ```
+
+Now we will create the ssh key pair to be able to access VMs in the OpenStack environment. You can name the pika-pika-api-key something else, but remember to stay consistent throughout later on when doing ssh or other commands.
+
+```
+ssh-keygen -b 2048 -t rsa -f pika-pika-api-key -P ""
+openstack keypair create --public-key pika-pika-api-key.pub pika-pika-api-key
+```
+
+Then we will create the VMs to set up our architecture.
+
+```
+openstack server create <VM-master> \
+--flavor m1.quad \
+--image JS-API-Featured-Ubuntu18-Feb-14-2020 \
+--key-name pika-pika-api-key-2 \
+--security-group pika-pika-security-group \
+--nic net-id=pika-pika-api-net \
+--wait
+
+openstack server create <VM-worker1> \
+--flavor m1.quad \
+--image JS-API-Featured-Ubuntu18-Feb-14-2020 \
+--key-name pika-pika-api-key-2 \
+--security-group pika-pika-security-group \
+--nic net-id=pika-pika-api-net \
+--wait
+
+openstack server create <VM-worker2> \
+--flavor m1.quad \
+--image JS-API-Featured-Ubuntu18-Feb-14-2020 \
+--key-name pika-pika-api-key-2 \
+--security-group pika-pika-security-group \
+--nic net-id=pika-pika-api-net \
+--wait
+
+```
+
+You can replace the VM names (VM-master, VM-worker1, VM-worker2) with appropriate names as you like. 
 
 
 
