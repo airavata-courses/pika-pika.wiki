@@ -117,7 +117,19 @@ ansible-playbook -i hosts ~/ansible/master.yml
 ansible-playbook -i hosts ~/ansible/workers.yml
 ```
 
+To login into your Kubernetes master, you can do:
 
+```
+ssh -i ~/openstack/<ssh-api-key> ubuntu@<VM-master-IP>
+```
+
+To verify your Kubernetes installation, run the following command:
+
+```
+kubectl get nodes
+```
+
+You should see the master and worker nodes working now. 
 
 
 
