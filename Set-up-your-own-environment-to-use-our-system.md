@@ -34,7 +34,7 @@ source <OpenRC file>
 
 Now we will create the ssh key pair to be able to access VMs in the OpenStack environment. You can name the pika-pika-api-key something else, but remember to stay consistent throughout later on when doing ssh or other commands.
 
-It will ask you for the password, just enter.
+It will ask you for the password, enter your IU jetstream password.
 
 ```
 ssh-keygen -b 2048 -t rsa -f pika-pika-api-key -P ""
