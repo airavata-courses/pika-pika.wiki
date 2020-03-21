@@ -150,7 +150,11 @@ Now you exit out of the VM by running the exit command. You will be back to the 
 ansible-playbook -i hosts /ansible/deploy.yml
 ```
 
-If you ssh back to the master node in Kubernetes, you will see all the pods being created in the system.
+If you login into master node in Kubernetes, you will see all the pods being created in the system. Use this command again
+
+```
+ssh -i ~/openstack/pika-pika-api-key ubuntu@<VM-master-IP>
+```
 
 You can now access the application by going to kubernetes-master-ip:30003.
 
