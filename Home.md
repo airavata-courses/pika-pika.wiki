@@ -72,7 +72,12 @@ openstack server create <VM-worker2> \
 
 You can replace the VM names (VM-master, VM-worker1, VM-worker2) with appropriate names as you like. 
 
+Then we will assign IPs to all 3 VMs. Do this for every VM you created above
 
+```
+openstack floating ip create public
+openstack server add floating ip <VM name> <your.ip.number.here>
+```
 
 
 
