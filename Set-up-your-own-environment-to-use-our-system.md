@@ -152,7 +152,7 @@ ansible-playbook -i hosts /ansible/deploy.yml
 
 If you ssh back to the master node in Kubernetes, you will see all the pods being created in the system.
 
-You can now access the application by going to <kubernetes-master-ip>:30003.
+You can now access the application by going to kubernetes-master-ip:30003.
 
 
 
