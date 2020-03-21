@@ -19,6 +19,26 @@ Tests: Apache JMeter
 Containerization, Deployment, and Orchestration Scripts/Software: Ansible, Apache Jetstream, Docker, Kubernetes.
 
 Based on the tests run on our system, we have the following results:
+Login :
+https://imgur.com/phe784q
+
+Register:
+https://imgur.com/XHSCU4L
+
+Execute Model : 
+https://imgur.com/ckuc34v
+
+Get Radar :
+https://imgur.com/zZxzFjy
+
+Get Files :
+https://imgur.com/tXC3aKF
+
+Update Results : 
+https://imgur.com/tqLdGtq
+
+Get Results :
+https://imgur.com/3tktlLD
 
 
 *Note: If you want to access the system, give us your ssh public key and we will add it to our set of API keys
