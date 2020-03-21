@@ -111,7 +111,10 @@ ansible all -m ping
 Once you see success, you are good to run all the ansible commands. 
 
 ```
-
+ansible-playbook -i hosts ~/ansible/initial.yml
+ansible-playbook -i hosts ~/ansible/kube-dependencies.yml
+ansible-playbook -i hosts ~/ansible/master.yml
+ansible-playbook -i hosts ~/ansible/workers.yml
 ```
 
 
