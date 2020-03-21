@@ -47,7 +47,7 @@ Then we will create the VMs to set up our architecture.
 openstack server create <VM-master> \
 --flavor m1.quad \
 --image JS-API-Featured-Ubuntu18-Feb-14-2020 \
---key-name pika-pika-api-key-2 \
+--key-name pika-pika-api-key \
 --security-group pika-pika-security-group \
 --nic net-id=pika-pika-api-net \
 --wait
@@ -55,7 +55,7 @@ openstack server create <VM-master> \
 openstack server create <VM-worker1> \
 --flavor m1.quad \
 --image JS-API-Featured-Ubuntu18-Feb-14-2020 \
---key-name pika-pika-api-key-2 \
+--key-name pika-pika-api-key \
 --security-group pika-pika-security-group \
 --nic net-id=pika-pika-api-net \
 --wait
@@ -63,7 +63,7 @@ openstack server create <VM-worker1> \
 openstack server create <VM-worker2> \
 --flavor m1.quad \
 --image JS-API-Featured-Ubuntu18-Feb-14-2020 \
---key-name pika-pika-api-key-2 \
+--key-name pika-pika-api-key \
 --security-group pika-pika-security-group \
 --nic net-id=pika-pika-api-net \
 --wait
@@ -78,3 +78,24 @@ Then we will assign IPs to all 3 VMs. Do this for every VM you created above
 openstack floating ip create public
 openstack server add floating ip <VM name> <your.ip.number.here>
 ```
+
+Now we have the VMs ready fully. Lets set up the Kubernetes system. For that, you'll run some Ansible playbooks.
+
+```
+cd ~/ansible
+```
+
+Now you have to replace the master_ip and worker_ip with the IPs of the master and worker VMs you created above.
+Also, you have to give absolute paths of the ssh keys you created.
+For example, 
+
+master ansible_host=149.165.170.200 ansible_user=ubuntu ansible_ssh_private_key_file=~/openstack/pika-pika-api-key
+ 
+You can do these by this command.
+```
+nano hosts
+```
+
+
+
+
