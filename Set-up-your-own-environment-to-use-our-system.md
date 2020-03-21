@@ -104,13 +104,18 @@ Now replace the lines for master and worker IPs in the hosts like this:
 master ansible_host=149.165.170.200 ansible_user=ubuntu ansible_ssh_private_key_file=~/openstack/pika-pika-api-key
 ```
 
-Then, change the initials.yml file. There, change the with_file tag with your ssh public key path.
+Then, change the initials.yml file. There, change the with_file tag with your ssh public key path. First open the intials.yml file like this:
+
 ```
-with_file
-  - ~/openstack/pika-pika-api-key    <---- absolute path of the ssh file you created
+nano intials.yml
 ```
 
-Next, you can test Ansible playbooks with the help of the ping command:
+```
+with_file
+  - ~/openstack/pika-pika-api-key.pub    <---- absolute path of the ssh file you created (the public key)
+```
+
+Next, you can test Ansible playbooks with the help of the ping command. Say yes to adding the fingerprint 3 times. (once for each of the VMs)
 
 ```
 ansible all -m ping
@@ -119,7 +124,7 @@ ansible all -m ping
 Once you see success, you are good to run all the ansible commands. 
 
 ```
-ansible-playbook -i hosts ~/ansible/initial.yml
+ansible-playbook -i hosts ~/ansible/initials.yml
 ansible-playbook -i hosts ~/ansible/kube-dependencies.yml
 ansible-playbook -i hosts ~/ansible/master.yml
 ansible-playbook -i hosts ~/ansible/workers.yml
