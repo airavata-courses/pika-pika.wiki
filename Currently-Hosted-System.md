@@ -5,11 +5,17 @@ Go ahead and register and explore the system. It is distributed architecture dep
 We have used the following tech stack:
 
 Frontend: ReactJS
-Backend: Nginx, NodeJS, Java, Python.
+
+Backend: Nginx, NodeJS, Java, Python
+
 Databases: MongoDB
+
 CI: Travis
+
 CD: Jenkins
+
 Tests: Apache JMeter
+
 Containerization, Deployment, and Orchestration Scripts/Software: Ansible, Apache Jetstream, Docker, Kubernetes.
 
 Based on the tests run on our system, we have the following results:
