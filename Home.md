@@ -1,3 +1,7 @@
+Welcome to the pika-pika wiki!
+
+Please find the architecture diagram at https://drive.google.com/file/d/1qHBmQgGoLnbUws8xLXEn1bedcwGb8UPz/view?usp=sharing
+
 # Dockerized Kafka
 
 Firstly, we add a dockerized version of Kafka and Zookeeper to the project. 
