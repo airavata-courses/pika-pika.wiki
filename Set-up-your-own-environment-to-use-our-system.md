@@ -71,7 +71,7 @@ openstack server create <VM-worker2> \
 
 ```
 
-Then we will assign IPs to all 3 VMs. Do this for every VM you created above
+Then we will assign IPs to all 3 VMs. Do this for every VM you created above like given below:
 
 ```
 openstack floating ip create public
