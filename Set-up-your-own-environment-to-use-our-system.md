@@ -34,12 +34,15 @@ source <OpenRC file>
 
 Now we will create the ssh key pair to be able to access VMs in the OpenStack environment. You can name the pika-pika-api-key something else, but remember to stay consistent throughout later on when doing ssh or other commands.
 
+It will ask you for the password, just enter.
+
 ```
 ssh-keygen -b 2048 -t rsa -f pika-pika-api-key -P ""
 openstack keypair create --public-key pika-pika-api-key.pub pika-pika-api-key
 ```
 
 Then we will create the VMs to set up our architecture.
+You can replace the VM names (VM-master, VM-worker1, VM-worker2) with appropriate names as you like. 
 
 ```
 openstack server create <VM-master> \
@@ -67,8 +70,6 @@ openstack server create <VM-worker2> \
 --wait
 
 ```
-
-You can replace the VM names (VM-master, VM-worker1, VM-worker2) with appropriate names as you like. 
 
 Then we will assign IPs to all 3 VMs. Do this for every VM you created above
 
