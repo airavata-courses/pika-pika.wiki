@@ -8,6 +8,8 @@ Kubernetes Master URL: ubuntu@149.165.170.200
 
 Go ahead and register and explore the system. It is distributed architecture deployed on Jetstream with Kubernetes orchestrating the different microservices which are replicated to handle the load better.
 
+In the Kubernetes master, we would advise not to kill our Kafka, Zookeeper, and mongo containers as some data loss can occur.
+
 We have used the following tech stack:
 
 Frontend: ReactJS
