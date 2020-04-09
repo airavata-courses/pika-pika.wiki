@@ -1,5 +1,11 @@
 Hello! For the currently hosted system, we have set up the website which is up and running on [http://js-170-200.jetstream-cloud.org:30003/](http://js-170-200.jetstream-cloud.org:30003/).
 
+Travis CI URL: https://travis-ci.org/github/airavata-courses/pika-pika
+
+Jenkins URL: http://149.165.171.113:8080/
+
+Kubernetes Master URL: ubuntu@149.165.170.200
+
 Go ahead and register and explore the system. It is distributed architecture deployed on Jetstream with Kubernetes orchestrating the different microservices which are replicated to handle the load better.
 
 We have used the following tech stack:
